@@ -2,31 +2,17 @@
 
 # TGrab
 
-Manage supported media downloads with a transfer queue, format choices and control over where your files go.
+TGrab is a standalone Windows app for downloading videos, audio, images and GIFs from supported links. It detects the media when you paste a link.
 
-![Windows](https://img.shields.io/badge/Platform-Windows-38bdf8?style=flat-square) ![Prepared version](https://img.shields.io/badge/Prepared_version-2.0.2-9b81fc?style=flat-square)
+## Install on Windows x64
 
-[Releases](https://github.com/T3GB/TGrab/releases) · [Report a problem](https://github.com/T3GB/TGrab/issues/new/choose)
+1. Open [Releases](https://github.com/T3GB/TGrab/releases) and download **TGrab-Setup.exe** under **Assets**.
+2. Run the installer and choose where to install TGrab.
 
-## What you can do
+## Your first download
 
-- Paste media links and manage a transfer queue
-- Choose output format and video quality
-- Select the destination folder
-- Switch between unlimited and limited download speed
-- Review download history
+Choose a save folder, then paste a link. You can adjust quality and speed limits in Settings, follow transfers in the queue and find past downloads in History.
 
-## Download
+Only download media you have permission to save.
 
-Release upload pending. Once published, download `TGrab-Setup.exe` from the [Releases page](https://github.com/T3GB/TGrab/releases).
-
-## Getting started
-
-Run the installer, paste a supported media link, choose the format and destination, then start the download. Download only media you have permission to save.
-
-## Feedback
-
-Include the app version, Windows version and steps to reproduce the issue.
-
----
-**By T3GB** · Discord: **@tb3e**
+[Report an issue](https://github.com/T3GB/TGrab/issues/new/choose) · **T3GB** · Discord **@tb3e**
