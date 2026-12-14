@@ -1,4 +1,3 @@
-![TGrab — Your media, where you want it.](assets/banner.svg)
 
 # TGrab
 
@@ -13,6 +12,5 @@ TGrab is a standalone Windows app for downloading videos, audio, images and GIFs
 
 Choose a save folder, then paste a link. You can adjust quality and speed limits in Settings, follow transfers in the queue and find past downloads in History.
 
-Only download media you have permission to save.
 
 [Report an issue](https://github.com/T3GB/TGrab/issues/new/choose) · **T3GB** · Discord **@tb3e**
