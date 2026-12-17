@@ -5,7 +5,7 @@ TGrab is a standalone Windows app for downloading videos, audio, images and GIFs
 
 ## Install on Windows x64
 
-1. Open [Releases](https://github.com/T3GB/TGrab/releases) and download **TGrab-Setup.exe** under **Assets**.
+1. [Download TGrab 2.0.5 for Windows x64](https://github.com/T3GB/TGrab/releases/download/v2.0.5/TGrab-Setup.exe).
 2. Run the installer and choose where to install TGrab.
 
 ## Your first download
